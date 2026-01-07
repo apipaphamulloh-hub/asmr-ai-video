@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Customize ASMR Video</title>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+<h2>?? Customize Your ASMR Video</h2>
+
+<form id="asmrForm">
+
+  <label>Select Sounds:</label>
+  <div class="checkbox-group">
+    <label><input type="checkbox" value="rain"> Rain</label>
+    <label><input type="checkbox" value="wind"> Wind</label>
+    <label><input type="checkbox" value="thunder"> Thunder</label>
+    <label><input type="checkbox" value="birds"> Birds</label>
+  </div>
+
+  <label>Duration (minutes):</label>
+  <input type="range" min="1" max="10" value="5" id="duration"/>
+  <span id="durationValue">5</span> min
+
+  <label>Visual Effects:</label>
+  <select id="visual">
+    <option value="none">None</option>
+    <option value="rain">Animated Raindrops</option>
+    <option value="lightning">Lightning</option>
+  </select>
+
+  <button type="submit" class="btn">Generate AI Video</button>
+</form>
+
+<div id="status"></div>
+
+<script src="js/app.js"></script>
+</body>
+</html>

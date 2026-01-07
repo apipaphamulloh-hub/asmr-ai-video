@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Generated Videos</title>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+<h2>?? Generated ASMR Videos</h2>
+
+<div class="gallery">
+  <video controls src="assets/demo-video.mp4"></video>
+  <div class="video-actions">
+    <a href="assets/demo-video.mp4" download class="btn">Download</a>
+    <button class="btn secondary">Share</button>
+  </div>
+</div>
+
+<footer>
+  <small>Videos are AI-generated simulations</small>
+</footer>
+
+</body>
+</html>

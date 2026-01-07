@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ASMR AI Video Generator</title>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+<header>
+  <h1>?? ASMR AI Video Generator</h1>
+  <p>Create calming AI-powered ambient videos</p>
+  <a href="customize.html" class="btn">Start Creating</a>
+</header>
+
+<section class="categories">
+  <h2>Sound Categories</h2>
+  <div class="grid">
+    <div class="card">?? Rain</div>
+    <div class="card">?? Wind</div>
+    <div class="card">? Thunder</div>
+    <div class="card">?? Birds</div>
+    <div class="card">?? Forest</div>
+    <div class="card">?? Ocean Waves</div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 ASMR AI Generator</p>
+  <small>AI-generated content for relaxation purposes only</small>
+</footer>
+
+</body>
+</html>

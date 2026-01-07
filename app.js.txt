@@ -1,0 +1,42 @@
+const form = document.getElementById("asmrForm");
+const statusDiv = document.getElementById("status");
+const durationSlider = document.getElementById("duration");
+const durationValue = document.getElementById("durationValue");
+
+if (durationSlider) {
+  durationSlider.addEventListener("input", () => {
+    durationValue.textContent = durationSlider.value;
+  });
+}
+
+if (form) {
+  form.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    statusDiv.textContent = "? Generating AI video...";
+
+    const sounds = [...document.querySelectorAll("input[type=checkbox]:checked")]
+      .map(cb => cb.value);
+
+    if (sounds.length === 0) {
+      statusDiv.textContent = "?? Please select at least one sound.";
+      return;
+    }
+
+    try {
+      // ?? Placeholder for AI video generation API
+      // Example:
+      // await fetch("/api/generate", { method: "POST", body: JSON.stringify(...) });
+
+      await new Promise(resolve => setTimeout(resolve, 2000)); // demo delay
+
+      statusDiv.textContent = "? Video generated! View it in the gallery.";
+      setTimeout(() => {
+        window.location.href = "gallery.html";
+      }, 1500);
+
+    } catch (error) {
+      console.error(error);
+      statusDiv.textContent = "? AI generation failed. Please try again.";
+    }
+  });
+}
